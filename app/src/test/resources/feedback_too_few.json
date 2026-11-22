@@ -1,0 +1,1583 @@
+{
+ "schema": 2,
+ "generated": "2026-11-11T21:42:38Z",
+ "basis": {
+  "date_from": "2026-11-07",
+  "date_to": "2026-11-11",
+  "days": 5,
+  "sessions": 28,
+  "impressions": 1052,
+  "first_views": 474,
+  "labelled": 447,
+  "likes": 44,
+  "liked_items": 44,
+  "downvotes": 0,
+  "like_rate": 0.092,
+  "comments": 8,
+  "largest_session_share": 0.22,
+  "skipped_rows": {},
+  "caveat": null
+ },
+ "label": "log dwell of first views; background and stats exits and video errors dropped; comment open time subtracted; top 1 % clipped; minus the fit on log(position in session + 1) and the session mean (sessions under 10 impressions share one mean). Residual 0 = session norm, +0.4 = about 1.5 times the usual dwell, -0.4 = about 0.7 times.",
+ "votes": {
+  "voting_sessions": 0,
+  "items": 0,
+  "down": 0,
+  "up": 0,
+  "legacy_up": 0,
+  "quiz_half": 0,
+  "legacy_up_all": 44,
+  "min_down": 10,
+  "downvoted": [],
+  "state": "too_few"
+ },
+ "min_n": 8,
+ "groups": {
+  "purpose": [
+   {
+    "value": "news",
+    "n": 28,
+    "median_dwell_s": 12.0,
+    "mean_residual": 0.459,
+    "se": 0.222,
+    "like_rate": 0.179,
+    "likes": 5,
+    "back_rate": 0.071,
+    "comments": 2,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "fun",
+    "n": 330,
+    "median_dwell_s": 7.1,
+    "mean_residual": 0.069,
+    "se": 0.05,
+    "like_rate": 0.103,
+    "likes": 34,
+    "back_rate": 0.121,
+    "comments": 4,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "learn",
+    "n": 85,
+    "median_dwell_s": 4.9,
+    "mean_residual": -0.416,
+    "se": 0.099,
+    "like_rate": 0.024,
+    "likes": 2,
+    "back_rate": 0.071,
+    "comments": 2,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   }
+  ],
+  "source": [
+   {
+    "value": "news",
+    "n": 47,
+    "median_dwell_s": 8.1,
+    "mean_residual": 0.282,
+    "se": 0.147,
+    "like_rate": 0.213,
+    "likes": 10,
+    "back_rate": 0.064,
+    "comments": 2,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "own",
+    "n": 26,
+    "median_dwell_s": 10.1,
+    "mean_residual": 0.261,
+    "se": 0.166,
+    "like_rate": 0.115,
+    "likes": 3,
+    "back_rate": 0.077,
+    "comments": 2,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "source-1",
+    "n": 10,
+    "median_dwell_s": 0.7,
+    "mean_residual": 0.022,
+    "se": 0.321,
+    "like_rate": 0.0,
+    "likes": 0,
+    "back_rate": 0.0,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "generated",
+    "n": 287,
+    "median_dwell_s": 7.4,
+    "mean_residual": -0.023,
+    "se": 0.058,
+    "like_rate": 0.08,
+    "likes": 23,
+    "back_rate": 0.125,
+    "comments": 4,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "tenor",
+    "n": 73,
+    "median_dwell_s": 5.5,
+    "mean_residual": -0.184,
+    "se": 0.087,
+    "like_rate": 0.068,
+    "likes": 5,
+    "back_rate": 0.096,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   }
+  ],
+  "media": [
+   {
+    "value": "video",
+    "n": 43,
+    "median_dwell_s": 10.5,
+    "mean_residual": 0.321,
+    "se": 0.129,
+    "like_rate": 0.14,
+    "likes": 6,
+    "back_rate": 0.093,
+    "comments": 5,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "card",
+    "n": 14,
+    "median_dwell_s": 0.7,
+    "mean_residual": -0.0,
+    "se": 0.236,
+    "like_rate": 0.0,
+    "likes": 0,
+    "back_rate": 0.0,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "gif",
+    "n": 187,
+    "median_dwell_s": 6.5,
+    "mean_residual": -0.025,
+    "se": 0.062,
+    "like_rate": 0.107,
+    "likes": 20,
+    "back_rate": 0.102,
+    "comments": 1,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "png",
+    "n": 203,
+    "median_dwell_s": 6.6,
+    "mean_residual": -0.045,
+    "se": 0.074,
+    "like_rate": 0.074,
+    "likes": 15,
+    "back_rate": 0.123,
+    "comments": 2,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   }
+  ],
+  "sound": [
+   {
+    "value": "silent",
+    "n": 330,
+    "median_dwell_s": 7.0,
+    "mean_residual": 0.027,
+    "se": 0.052,
+    "like_rate": 0.097,
+    "likes": 32,
+    "back_rate": 0.112,
+    "comments": 4,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "sound",
+    "n": 117,
+    "median_dwell_s": 6.2,
+    "mean_residual": -0.077,
+    "se": 0.091,
+    "like_rate": 0.077,
+    "likes": 9,
+    "back_rate": 0.094,
+    "comments": 4,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   }
+  ],
+  "topic": [
+   {
+    "value": "topic-1",
+    "n": 23,
+    "median_dwell_s": 11.6,
+    "mean_residual": 0.299,
+    "se": 0.207,
+    "like_rate": 0.043,
+    "likes": 1,
+    "back_rate": 0.087,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "news",
+    "n": 47,
+    "median_dwell_s": 8.1,
+    "mean_residual": 0.282,
+    "se": 0.147,
+    "like_rate": 0.213,
+    "likes": 10,
+    "back_rate": 0.064,
+    "comments": 2,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "topic-2",
+    "n": 9,
+    "median_dwell_s": 9.8,
+    "mean_residual": 0.249,
+    "se": 0.263,
+    "like_rate": 0.222,
+    "likes": 2,
+    "back_rate": 0.111,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "topic-3",
+    "n": 44,
+    "median_dwell_s": 8.7,
+    "mean_residual": 0.147,
+    "se": 0.14,
+    "like_rate": 0.068,
+    "likes": 3,
+    "back_rate": 0.114,
+    "comments": 4,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "topic-4",
+    "n": 38,
+    "median_dwell_s": 9.4,
+    "mean_residual": 0.14,
+    "se": 0.145,
+    "like_rate": 0.158,
+    "likes": 6,
+    "back_rate": 0.158,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "topic-5",
+    "n": 25,
+    "median_dwell_s": 6.5,
+    "mean_residual": 0.023,
+    "se": 0.19,
+    "like_rate": 0.12,
+    "likes": 3,
+    "back_rate": 0.24,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "topic-6",
+    "n": 10,
+    "median_dwell_s": 0.7,
+    "mean_residual": 0.022,
+    "se": 0.321,
+    "like_rate": 0.0,
+    "likes": 0,
+    "back_rate": 0.0,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "topic-7",
+    "n": 42,
+    "median_dwell_s": 6.4,
+    "mean_residual": -0.025,
+    "se": 0.13,
+    "like_rate": 0.143,
+    "likes": 6,
+    "back_rate": 0.071,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "topic-8",
+    "n": 15,
+    "median_dwell_s": 6.2,
+    "mean_residual": -0.167,
+    "se": 0.259,
+    "like_rate": 0.0,
+    "likes": 0,
+    "back_rate": 0.0,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "topic-9",
+    "n": 15,
+    "median_dwell_s": 6.9,
+    "mean_residual": -0.256,
+    "se": 0.171,
+    "like_rate": 0.0,
+    "likes": 0,
+    "back_rate": 0.067,
+    "comments": 1,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "topic-10",
+    "n": 22,
+    "median_dwell_s": 5.1,
+    "mean_residual": -0.314,
+    "se": 0.215,
+    "like_rate": 0.091,
+    "likes": 2,
+    "back_rate": 0.182,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "topic-11",
+    "n": 24,
+    "median_dwell_s": 4.1,
+    "mean_residual": -0.408,
+    "se": 0.133,
+    "like_rate": 0.083,
+    "likes": 2,
+    "back_rate": 0.083,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "topic-12",
+    "n": 17,
+    "median_dwell_s": 5.2,
+    "mean_residual": -0.493,
+    "se": 0.214,
+    "like_rate": 0.059,
+    "likes": 1,
+    "back_rate": 0.118,
+    "comments": 1,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "topic-13",
+    "n": 8,
+    "median_dwell_s": 3.9,
+    "mean_residual": -0.58,
+    "se": 0.413,
+    "like_rate": 0.0,
+    "likes": 0,
+    "back_rate": 0.0,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "topic-14",
+    "n": 8,
+    "median_dwell_s": 1.3,
+    "mean_residual": -0.804,
+    "se": 0.338,
+    "like_rate": 0.125,
+    "likes": 1,
+    "back_rate": 0.125,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   }
+  ],
+  "format": [
+   {
+    "value": "format-1",
+    "n": 25,
+    "median_dwell_s": 11.3,
+    "mean_residual": 0.405,
+    "se": 0.246,
+    "like_rate": 0.12,
+    "likes": 3,
+    "back_rate": 0.08,
+    "comments": 1,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "format-2",
+    "n": 42,
+    "median_dwell_s": 8.2,
+    "mean_residual": 0.332,
+    "se": 0.104,
+    "like_rate": 0.119,
+    "likes": 5,
+    "back_rate": 0.119,
+    "comments": 1,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "format-3",
+    "n": 44,
+    "median_dwell_s": 10.5,
+    "mean_residual": 0.313,
+    "se": 0.142,
+    "like_rate": 0.136,
+    "likes": 6,
+    "back_rate": 0.182,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "format-4",
+    "n": 15,
+    "median_dwell_s": 9.8,
+    "mean_residual": 0.3,
+    "se": 0.231,
+    "like_rate": 0.0,
+    "likes": 0,
+    "back_rate": 0.267,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "format-5",
+    "n": 13,
+    "median_dwell_s": 10.3,
+    "mean_residual": 0.268,
+    "se": 0.209,
+    "like_rate": 0.154,
+    "likes": 2,
+    "back_rate": 0.0,
+    "comments": 1,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "format-6",
+    "n": 9,
+    "median_dwell_s": 5.9,
+    "mean_residual": 0.252,
+    "se": 0.268,
+    "like_rate": 0.222,
+    "likes": 2,
+    "back_rate": 0.333,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "format-7",
+    "n": 20,
+    "median_dwell_s": 8.5,
+    "mean_residual": 0.08,
+    "se": 0.192,
+    "like_rate": 0.05,
+    "likes": 1,
+    "back_rate": 0.0,
+    "comments": 1,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "format-8",
+    "n": 13,
+    "median_dwell_s": 6.0,
+    "mean_residual": 0.065,
+    "se": 0.239,
+    "like_rate": 0.0,
+    "likes": 0,
+    "back_rate": 0.0,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "format-9",
+    "n": 40,
+    "median_dwell_s": 7.5,
+    "mean_residual": 0.033,
+    "se": 0.155,
+    "like_rate": 0.05,
+    "likes": 2,
+    "back_rate": 0.1,
+    "comments": 1,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "format-10",
+    "n": 14,
+    "median_dwell_s": 0.7,
+    "mean_residual": -0.0,
+    "se": 0.236,
+    "like_rate": 0.0,
+    "likes": 0,
+    "back_rate": 0.0,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "format-11",
+    "n": 13,
+    "median_dwell_s": 6.5,
+    "mean_residual": -0.014,
+    "se": 0.218,
+    "like_rate": 0.154,
+    "likes": 2,
+    "back_rate": 0.154,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "format-12",
+    "n": 9,
+    "median_dwell_s": 6.1,
+    "mean_residual": -0.064,
+    "se": 0.203,
+    "like_rate": 0.222,
+    "likes": 2,
+    "back_rate": 0.0,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "format-13",
+    "n": 61,
+    "median_dwell_s": 5.4,
+    "mean_residual": -0.228,
+    "se": 0.089,
+    "like_rate": 0.082,
+    "likes": 5,
+    "back_rate": 0.115,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "format-14",
+    "n": 11,
+    "median_dwell_s": 5.2,
+    "mean_residual": -0.374,
+    "se": 0.357,
+    "like_rate": 0.091,
+    "likes": 1,
+    "back_rate": 0.091,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "format-15",
+    "n": 25,
+    "median_dwell_s": 4.6,
+    "mean_residual": -0.419,
+    "se": 0.232,
+    "like_rate": 0.04,
+    "likes": 1,
+    "back_rate": 0.0,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "format-16",
+    "n": 8,
+    "median_dwell_s": 3.6,
+    "mean_residual": -0.471,
+    "se": 0.484,
+    "like_rate": 0.0,
+    "likes": 0,
+    "back_rate": 0.125,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "format-17",
+    "n": 9,
+    "median_dwell_s": 1.8,
+    "mean_residual": -0.642,
+    "se": 0.346,
+    "like_rate": 0.111,
+    "likes": 1,
+    "back_rate": 0.0,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "format-18",
+    "n": 10,
+    "median_dwell_s": 2.6,
+    "mean_residual": -0.776,
+    "se": 0.245,
+    "like_rate": 0.0,
+    "likes": 0,
+    "back_rate": 0.3,
+    "comments": 1,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "format-19",
+    "n": 8,
+    "median_dwell_s": 2.0,
+    "mean_residual": -0.814,
+    "se": 0.238,
+    "like_rate": 0.0,
+    "likes": 0,
+    "back_rate": 0.125,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   }
+  ],
+  "blog": [
+   {
+    "value": "blog-1",
+    "n": 12,
+    "median_dwell_s": 7.4,
+    "mean_residual": 0.392,
+    "se": 0.317,
+    "like_rate": 0.167,
+    "likes": 2,
+    "back_rate": 0.083,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "blog-2",
+    "n": 12,
+    "median_dwell_s": 6.8,
+    "mean_residual": 0.16,
+    "se": 0.298,
+    "like_rate": 0.0,
+    "likes": 0,
+    "back_rate": 0.083,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "blog-3",
+    "n": 11,
+    "median_dwell_s": 8.2,
+    "mean_residual": 0.075,
+    "se": 0.327,
+    "like_rate": 0.455,
+    "likes": 5,
+    "back_rate": 0.0,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   }
+  ],
+  "brightness": [
+   {
+    "value": "light",
+    "n": 136,
+    "median_dwell_s": 7.7,
+    "mean_residual": 0.101,
+    "se": 0.079,
+    "like_rate": 0.096,
+    "likes": 13,
+    "back_rate": 0.154,
+    "comments": 1,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "mid",
+    "n": 118,
+    "median_dwell_s": 7.1,
+    "mean_residual": 0.085,
+    "se": 0.07,
+    "like_rate": 0.11,
+    "likes": 13,
+    "back_rate": 0.102,
+    "comments": 1,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "dark",
+    "n": 178,
+    "median_dwell_s": 6.5,
+    "mean_residual": -0.144,
+    "se": 0.08,
+    "like_rate": 0.084,
+    "likes": 15,
+    "back_rate": 0.079,
+    "comments": 6,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   }
+  ],
+  "colourfulness": [
+   {
+    "value": "high",
+    "n": 144,
+    "median_dwell_s": 7.7,
+    "mean_residual": 0.125,
+    "se": 0.076,
+    "like_rate": 0.146,
+    "likes": 21,
+    "back_rate": 0.111,
+    "comments": 6,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "mid",
+    "n": 145,
+    "median_dwell_s": 6.9,
+    "mean_residual": 0.059,
+    "se": 0.076,
+    "like_rate": 0.09,
+    "likes": 13,
+    "back_rate": 0.11,
+    "comments": 2,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "low",
+    "n": 143,
+    "median_dwell_s": 6.2,
+    "mean_residual": -0.2,
+    "se": 0.082,
+    "like_rate": 0.049,
+    "likes": 7,
+    "back_rate": 0.105,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   }
+  ],
+  "hue": [
+   {
+    "value": "green",
+    "n": 29,
+    "median_dwell_s": 9.0,
+    "mean_residual": 0.256,
+    "se": 0.158,
+    "like_rate": 0.241,
+    "likes": 7,
+    "back_rate": 0.138,
+    "comments": 1,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "red",
+    "n": 27,
+    "median_dwell_s": 6.0,
+    "mean_residual": 0.21,
+    "se": 0.175,
+    "like_rate": 0.074,
+    "likes": 2,
+    "back_rate": 0.148,
+    "comments": 1,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "grey",
+    "n": 79,
+    "median_dwell_s": 7.5,
+    "mean_residual": 0.074,
+    "se": 0.116,
+    "like_rate": 0.051,
+    "likes": 4,
+    "back_rate": 0.114,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "orange",
+    "n": 72,
+    "median_dwell_s": 6.9,
+    "mean_residual": 0.043,
+    "se": 0.099,
+    "like_rate": 0.125,
+    "likes": 9,
+    "back_rate": 0.125,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "cyan",
+    "n": 27,
+    "median_dwell_s": 8.3,
+    "mean_residual": 0.005,
+    "se": 0.153,
+    "like_rate": 0.074,
+    "likes": 2,
+    "back_rate": 0.074,
+    "comments": 3,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "blue",
+    "n": 170,
+    "median_dwell_s": 6.5,
+    "mean_residual": -0.137,
+    "se": 0.075,
+    "like_rate": 0.088,
+    "likes": 15,
+    "back_rate": 0.1,
+    "comments": 3,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "yellow",
+    "n": 18,
+    "median_dwell_s": 5.1,
+    "mean_residual": -0.374,
+    "se": 0.2,
+    "like_rate": 0.111,
+    "likes": 2,
+    "back_rate": 0.111,
+    "comments": 0,
+    "voted_n": 0,
+    "up": 0,
+    "down": 0,
+    "quiz_half": 0
+   }
+  ]
+ },
+ "too_few": {
+  "purpose": [
+   {
+    "value": "quiz",
+    "n": 4,
+    "comments": 0
+   }
+  ],
+  "source": [
+   {
+    "value": "source-2",
+    "n": 4,
+    "comments": 0
+   }
+  ],
+  "media": [],
+  "sound": [],
+  "topic": [
+   {
+    "value": "topic-15",
+    "n": 7,
+    "comments": 0
+   },
+   {
+    "value": "topic-16",
+    "n": 7,
+    "comments": 0
+   },
+   {
+    "value": "topic-17",
+    "n": 7,
+    "comments": 0
+   },
+   {
+    "value": "topic-18",
+    "n": 6,
+    "comments": 0
+   },
+   {
+    "value": "topic-19",
+    "n": 6,
+    "comments": 0
+   },
+   {
+    "value": "topic-20",
+    "n": 6,
+    "comments": 0
+   },
+   {
+    "value": "topic-21",
+    "n": 5,
+    "comments": 0
+   },
+   {
+    "value": "topic-22",
+    "n": 3,
+    "comments": 0
+   },
+   {
+    "value": "topic-23",
+    "n": 3,
+    "comments": 0
+   },
+   {
+    "value": "topic-24",
+    "n": 3,
+    "comments": 0
+   },
+   {
+    "value": "topic-25",
+    "n": 3,
+    "comments": 0
+   },
+   {
+    "value": "topic-26",
+    "n": 3,
+    "comments": 0
+   },
+   {
+    "value": "topic-27",
+    "n": 3,
+    "comments": 0
+   },
+   {
+    "value": "topic-28",
+    "n": 2,
+    "comments": 0
+   },
+   {
+    "value": "topic-29",
+    "n": 2,
+    "comments": 0
+   },
+   {
+    "value": "topic-30",
+    "n": 2,
+    "comments": 0
+   },
+   {
+    "value": "topic-31",
+    "n": 2,
+    "comments": 0
+   },
+   {
+    "value": "topic-32",
+    "n": 2,
+    "comments": 0
+   },
+   {
+    "value": "topic-33",
+    "n": 2,
+    "comments": 0
+   },
+   {
+    "value": "topic-34",
+    "n": 2,
+    "comments": 0
+   },
+   {
+    "value": "topic-35",
+    "n": 2,
+    "comments": 0
+   },
+   {
+    "value": "topic-36",
+    "n": 2,
+    "comments": 0
+   },
+   {
+    "value": "topic-37",
+    "n": 1,
+    "comments": 0
+   },
+   {
+    "value": "topic-38",
+    "n": 1,
+    "comments": 0
+   },
+   {
+    "value": "topic-39",
+    "n": 1,
+    "comments": 0
+   },
+   {
+    "value": "topic-40",
+    "n": 1,
+    "comments": 0
+   },
+   {
+    "value": "topic-41",
+    "n": 1,
+    "comments": 0
+   },
+   {
+    "value": "topic-42",
+    "n": 1,
+    "comments": 0
+   },
+   {
+    "value": "topic-43",
+    "n": 1,
+    "comments": 0
+   },
+   {
+    "value": "topic-44",
+    "n": 1,
+    "comments": 0
+   },
+   {
+    "value": "topic-45",
+    "n": 1,
+    "comments": 0
+   },
+   {
+    "value": "topic-46",
+    "n": 1,
+    "comments": 0
+   },
+   {
+    "value": "topic-47",
+    "n": 1,
+    "comments": 0
+   },
+   {
+    "value": "topic-48",
+    "n": 1,
+    "comments": 0
+   },
+   {
+    "value": "topic-49",
+    "n": 1,
+    "comments": 0
+   },
+   {
+    "value": "topic-50",
+    "n": 1,
+    "comments": 0
+   },
+   {
+    "value": "topic-51",
+    "n": 1,
+    "comments": 0
+   },
+   {
+    "value": "topic-52",
+    "n": 1,
+    "comments": 0
+   },
+   {
+    "value": "topic-53",
+    "n": 1,
+    "comments": 0
+   },
+   {
+    "value": "topic-54",
+    "n": 1,
+    "comments": 0
+   },
+   {
+    "value": "topic-55",
+    "n": 1,
+    "comments": 0
+   },
+   {
+    "value": "topic-56",
+    "n": 1,
+    "comments": 0
+   }
+  ],
+  "format": [
+   {
+    "value": "format-20",
+    "n": 7,
+    "comments": 0
+   },
+   {
+    "value": "format-21",
+    "n": 7,
+    "comments": 0
+   },
+   {
+    "value": "format-22",
+    "n": 5,
+    "comments": 1
+   },
+   {
+    "value": "format-23",
+    "n": 5,
+    "comments": 0
+   },
+   {
+    "value": "format-24",
+    "n": 4,
+    "comments": 0
+   },
+   {
+    "value": "format-25",
+    "n": 4,
+    "comments": 0
+   },
+   {
+    "value": "format-26",
+    "n": 3,
+    "comments": 0
+   },
+   {
+    "value": "format-27",
+    "n": 3,
+    "comments": 0
+   },
+   {
+    "value": "format-28",
+    "n": 3,
+    "comments": 0
+   },
+   {
+    "value": "format-29",
+    "n": 3,
+    "comments": 1
+   },
+   {
+    "value": "format-30",
+    "n": 3,
+    "comments": 0
+   },
+   {
+    "value": "format-31",
+    "n": 3,
+    "comments": 0
+   },
+   {
+    "value": "format-32",
+    "n": 3,
+    "comments": 0
+   },
+   {
+    "value": "format-33",
+    "n": 2,
+    "comments": 0
+   },
+   {
+    "value": "format-34",
+    "n": 1,
+    "comments": 0
+   },
+   {
+    "value": "format-35",
+    "n": 1,
+    "comments": 0
+   },
+   {
+    "value": "format-36",
+    "n": 1,
+    "comments": 0
+   }
+  ],
+  "blog": [
+   {
+    "value": "blog-4",
+    "n": 7,
+    "comments": 2
+   },
+   {
+    "value": "blog-5",
+    "n": 2,
+    "comments": 0
+   },
+   {
+    "value": "blog-6",
+    "n": 2,
+    "comments": 0
+   },
+   {
+    "value": "blog-7",
+    "n": 1,
+    "comments": 0
+   }
+  ],
+  "brightness": [],
+  "colourfulness": [],
+  "hue": [
+   {
+    "value": "purple",
+    "n": 6,
+    "comments": 0
+   },
+   {
+    "value": "pink",
+    "n": 4,
+    "comments": 0
+   }
+  ]
+ },
+ "top": [
+  {
+   "id": "item-001",
+   "template": "format-1",
+   "caption": "Item 1",
+   "residual": 2.26,
+   "dwell_s": 461.7
+  },
+  {
+   "id": "item-002",
+   "template": "format-10",
+   "caption": "Item 2",
+   "residual": 2.14,
+   "dwell_s": 5.3
+  },
+  {
+   "id": "item-003",
+   "template": "format-1",
+   "caption": "Item 3",
+   "residual": 2.08,
+   "dwell_s": 48.8
+  },
+  {
+   "id": "item-004",
+   "template": "format-9",
+   "caption": "Item 4",
+   "residual": 2.01,
+   "dwell_s": 199.6
+  },
+  {
+   "id": "item-005",
+   "template": "format-2",
+   "caption": "Item 5",
+   "residual": 2.0,
+   "dwell_s": 19.2
+  },
+  {
+   "id": "item-006",
+   "template": "format-22",
+   "caption": "Item 6",
+   "residual": 1.99,
+   "dwell_s": 61.5
+  },
+  {
+   "id": "item-007",
+   "template": "format-9",
+   "caption": "Item 7",
+   "residual": 1.91,
+   "dwell_s": 17.1
+  },
+  {
+   "id": "item-008",
+   "template": "format-1",
+   "caption": "Item 8",
+   "residual": 1.85,
+   "dwell_s": 45.3
+  },
+  {
+   "id": "item-009",
+   "template": "format-15",
+   "caption": "Item 9",
+   "residual": 1.81,
+   "dwell_s": 41.8
+  },
+  {
+   "id": "item-010",
+   "template": "format-4",
+   "caption": "Item 10",
+   "residual": 1.77,
+   "dwell_s": 14.0
+  }
+ ],
+ "bottom": [
+  {
+   "id": "item-011",
+   "template": "format-1",
+   "caption": "Item 11",
+   "residual": -2.74,
+   "dwell_s": 0.5
+  },
+  {
+   "id": "item-012",
+   "template": "format-3",
+   "caption": "Item 12",
+   "residual": -2.66,
+   "dwell_s": 0.5
+  },
+  {
+   "id": "item-013",
+   "template": "format-15",
+   "caption": "Item 13",
+   "residual": -2.49,
+   "dwell_s": 0.6
+  },
+  {
+   "id": "item-014",
+   "template": "format-3",
+   "caption": "Item 14",
+   "residual": -2.3,
+   "dwell_s": 0.5
+  },
+  {
+   "id": "item-015",
+   "template": "format-15",
+   "caption": "Item 15",
+   "residual": -2.12,
+   "dwell_s": 1.0
+  },
+  {
+   "id": "item-016",
+   "template": "format-14",
+   "caption": "Item 16",
+   "residual": -2.09,
+   "dwell_s": 0.8
+  },
+  {
+   "id": "item-017",
+   "template": "format-21",
+   "caption": "Item 17",
+   "residual": -2.02,
+   "dwell_s": 0.9
+  },
+  {
+   "id": "item-018",
+   "template": "format-16",
+   "caption": "Item 18",
+   "residual": -2.01,
+   "dwell_s": 1.1
+  },
+  {
+   "id": "item-019",
+   "template": "format-15",
+   "caption": "Item 19",
+   "residual": -1.96,
+   "dwell_s": 0.9
+  },
+  {
+   "id": "item-020",
+   "template": "format-13",
+   "caption": "Item 20",
+   "residual": -1.95,
+   "dwell_s": 0.7
+  }
+ ],
+ "comments": [
+  {
+   "time": "2026-11-09 22:36",
+   "item": "item-021",
+   "caption": "Item 21",
+   "text": "too fast to read"
+  },
+  {
+   "time": "2026-11-09 22:22",
+   "item": "item-022",
+   "caption": "Item 22",
+   "text": "more like this"
+  },
+  {
+   "time": "2026-11-09 22:11",
+   "item": "item-023",
+   "caption": "Item 23",
+   "text": "why is there no voice here"
+  },
+  {
+   "time": "2026-11-09 22:09",
+   "item": "item-024",
+   "caption": "Item 24",
+   "text": "the sound is too loud"
+  },
+  {
+   "time": "2026-11-09 22:08",
+   "item": "item-025",
+   "caption": "Item 25",
+   "text": "what does this mean"
+  },
+  {
+   "time": "2026-11-09 22:08",
+   "item": "item-026",
+   "caption": "Item 26",
+   "text": "nice one"
+  },
+  {
+   "time": "2026-11-09 22:07",
+   "item": "item-027",
+   "caption": "Item 27",
+   "text": "please slow this down"
+  },
+  {
+   "time": "2026-11-09 22:03",
+   "item": "item-028",
+   "caption": "Item 28",
+   "text": "shorter next time"
+  }
+ ],
+ "observations": {
+  "more": [
+   "format format-2: dwell about x1.39 of the session norm (n=42, median 8.2 s, 5 liked)",
+   "media type video: dwell about x1.38 of the session norm (n=43, median 10.5 s, 6 liked)",
+   "format format-3: dwell about x1.37 of the session norm (n=44, median 10.5 s, 6 liked)",
+   "purpose news: dwell about x1.58 of the session norm (n=28, median 12.0 s, 5 liked)"
+  ],
+  "less": [
+   "purpose learn: dwell about x0.66 of the session norm (n=85, median 4.9 s, 2 liked)",
+   "format format-19: dwell about x0.44 of the session norm (n=8, median 2.0 s, 0 liked)",
+   "format format-18: dwell about x0.46 of the session norm (n=10, median 2.6 s, 0 liked)",
+   "topic topic-11: dwell about x0.66 of the session norm (n=24, median 4.1 s, 2 liked)"
+  ],
+  "liked": [
+   "news blog blog-3: liked 5 of 11 items (46%, all items 9%)",
+   "topic news: liked 10 of 47 items (21%, all items 9%)",
+   "source news: liked 10 of 47 items (21%, all items 9%)"
+  ]
+ }
+}

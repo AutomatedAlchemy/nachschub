@@ -1,0 +1,1462 @@
+{
+ "schema": 2,
+ "generated": "2026-11-11T05:00:00Z",
+ "basis": {
+  "date_from": "2026-11-06",
+  "date_to": "2026-11-08",
+  "days": 3,
+  "sessions": 3,
+  "impressions": 240,
+  "first_views": 240,
+  "labelled": 216,
+  "likes": 22,
+  "liked_items": 22,
+  "downvotes": 24,
+  "like_rate": 0.102,
+  "comments": 5,
+  "largest_session_share": 0.33,
+  "skipped_rows": {},
+  "caveat": null
+ },
+ "label": "log dwell of first views; background and stats exits and video errors dropped; comment open time subtracted; top 1 % clipped; minus the fit on log(position in session + 1) and the session mean (sessions under 10 impressions share one mean). Residual 0 = session norm, +0.4 = about 1.5 times the usual dwell, -0.4 = about 0.7 times.",
+ "votes": {
+  "voting_sessions": 3,
+  "items": 240,
+  "down": 24,
+  "up": 22,
+  "legacy_up": 0,
+  "quiz_half": 27,
+  "legacy_up_all": 0,
+  "min_down": 10,
+  "downvoted": [
+   {
+    "id": "memes-explainer-g002",
+    "caption": "Memes item 2",
+    "format": "explainer",
+    "template": "explainer-t"
+   },
+   {
+    "id": "memes-quiz-g009",
+    "caption": "Memes item 9",
+    "format": "quiz",
+    "template": "quiz-t"
+   },
+   {
+    "id": "memes-fast-g016",
+    "caption": "Memes item 16",
+    "format": "fast",
+    "template": "fast-t"
+   },
+   {
+    "id": "space-fast-g072",
+    "caption": "Space item 72",
+    "format": "fast",
+    "template": "fast-t"
+   },
+   {
+    "id": "memes-quiz-g088",
+    "caption": "Memes item 88",
+    "format": "quiz",
+    "template": "quiz-t"
+   },
+   {
+    "id": "memes-explainer-g105",
+    "caption": "Memes item 105",
+    "format": "explainer",
+    "template": "explainer-t"
+   },
+   {
+    "id": "memes-meme-g115",
+    "caption": "Memes item 115",
+    "format": "meme",
+    "template": "meme-t"
+   },
+   {
+    "id": "memes-meme-g116",
+    "caption": "Memes item 116",
+    "format": "meme",
+    "template": "meme-t"
+   },
+   {
+    "id": "memes-quiz-g117",
+    "caption": "Memes item 117",
+    "format": "quiz",
+    "template": "quiz-t"
+   },
+   {
+    "id": "memes-slow-g123",
+    "caption": "Memes item 123",
+    "format": "slow",
+    "template": "slow-t"
+   },
+   {
+    "id": "history-fast-g124",
+    "caption": "History item 124",
+    "format": "fast",
+    "template": "fast-t"
+   },
+   {
+    "id": "memes-slow-g130",
+    "caption": "Memes item 130",
+    "format": "slow",
+    "template": "slow-t"
+   },
+   {
+    "id": "memes-quiz-g145",
+    "caption": "Memes item 145",
+    "format": "quiz",
+    "template": "quiz-t"
+   },
+   {
+    "id": "memes-explainer-g146",
+    "caption": "Memes item 146",
+    "format": "explainer",
+    "template": "explainer-t"
+   },
+   {
+    "id": "memes-quiz-g147",
+    "caption": "Memes item 147",
+    "format": "quiz",
+    "template": "quiz-t"
+   },
+   {
+    "id": "memes-quiz-g154",
+    "caption": "Memes item 154",
+    "format": "quiz",
+    "template": "quiz-t"
+   },
+   {
+    "id": "music-fast-g172",
+    "caption": "Music item 172",
+    "format": "fast",
+    "template": "fast-t"
+   },
+   {
+    "id": "memes-meme-g174",
+    "caption": "Memes item 174",
+    "format": "meme",
+    "template": "meme-t"
+   },
+   {
+    "id": "memes-slow-g178",
+    "caption": "Memes item 178",
+    "format": "slow",
+    "template": "slow-t"
+   },
+   {
+    "id": "cats-fast-g189",
+    "caption": "Cats item 189",
+    "format": "fast",
+    "template": "fast-t"
+   }
+  ],
+  "state": "analysis",
+  "base_rate": 0.1,
+  "compare": {
+   "topic": {
+    "auc": 0.896,
+    "lo": 0.793,
+    "lo_adj": 0.738,
+    "hi": 0.946,
+    "coverage": 1.0,
+    "columns": 13
+   },
+   "production": {
+    "auc": 0.306,
+    "lo": 0.17,
+    "lo_adj": 0.133,
+    "hi": 0.468,
+    "coverage": 1.0,
+    "columns": 21,
+    "behind_best": 0.59,
+    "behind_lo": 0.354
+   },
+   "colour": {
+    "auc": 0.712,
+    "lo": 0.581,
+    "lo_adj": 0.545,
+    "hi": 0.899,
+    "coverage": 0.78,
+    "columns": 17,
+    "behind_best": 0.184,
+    "behind_lo": -0.102
+   },
+   "embedding": {
+    "auc": 0.836,
+    "lo": 0.677,
+    "lo_adj": 0.646,
+    "hi": 1.0,
+    "coverage": 1.0,
+    "columns": 64,
+    "behind_best": 0.06,
+    "behind_lo": -0.205
+   }
+  },
+  "best": "topic",
+  "neighbours": {
+   "vis": {
+    "down_items": 16,
+    "mean_cos_down": 0.726,
+    "mean_cos_random": -0.006,
+    "p": 0.0
+   },
+   "cap": {
+    "down_items": 24,
+    "mean_cos_down": -0.015,
+    "mean_cos_random": -0.004,
+    "p": 0.889
+   }
+  },
+  "rates": {
+   "purpose": [
+    {
+     "value": "news",
+     "n": 78,
+     "down": 10,
+     "up": 11,
+     "quiz": 6,
+     "rate": 0.128
+    },
+    {
+     "value": "fun",
+     "n": 75,
+     "down": 8,
+     "up": 6,
+     "quiz": 7,
+     "rate": 0.107
+    },
+    {
+     "value": "learn",
+     "n": 87,
+     "down": 6,
+     "up": 5,
+     "quiz": 14,
+     "rate": 0.069
+    }
+   ],
+   "topic": [
+    {
+     "value": "memes",
+     "n": 32,
+     "down": 20,
+     "up": 1,
+     "quiz": 1,
+     "rate": 0.625
+    },
+    {
+     "value": "space",
+     "n": 26,
+     "down": 1,
+     "up": 1,
+     "quiz": 4,
+     "rate": 0.038
+    },
+    {
+     "value": "music",
+     "n": 27,
+     "down": 1,
+     "up": 2,
+     "quiz": 7,
+     "rate": 0.037
+    },
+    {
+     "value": "history",
+     "n": 30,
+     "down": 1,
+     "up": 3,
+     "quiz": 2,
+     "rate": 0.033
+    },
+    {
+     "value": "cats",
+     "n": 35,
+     "down": 1,
+     "up": 3,
+     "quiz": 4,
+     "rate": 0.029
+    },
+    {
+     "value": "cooking",
+     "n": 37,
+     "down": 0,
+     "up": 4,
+     "quiz": 4,
+     "rate": 0.0
+    },
+    {
+     "value": "physics",
+     "n": 30,
+     "down": 0,
+     "up": 5,
+     "quiz": 3,
+     "rate": 0.0
+    },
+    {
+     "value": "chemistry",
+     "n": 23,
+     "down": 0,
+     "up": 3,
+     "quiz": 2,
+     "rate": 0.0
+    }
+   ],
+   "blog": [
+    {
+     "value": "materials-desk",
+     "n": 20,
+     "down": 3,
+     "up": 2,
+     "quiz": 3,
+     "rate": 0.15
+    },
+    {
+     "value": "model-desk",
+     "n": 19,
+     "down": 0,
+     "up": 4,
+     "quiz": 1,
+     "rate": 0.0
+    }
+   ],
+   "source": [
+    {
+     "value": "blog",
+     "n": 56,
+     "down": 7,
+     "up": 7,
+     "quiz": 6,
+     "rate": 0.125
+    },
+    {
+     "value": "tenor",
+     "n": 60,
+     "down": 6,
+     "up": 4,
+     "quiz": 7,
+     "rate": 0.1
+    },
+    {
+     "value": "generated",
+     "n": 67,
+     "down": 6,
+     "up": 3,
+     "quiz": 11,
+     "rate": 0.09
+    },
+    {
+     "value": "own",
+     "n": 57,
+     "down": 5,
+     "up": 8,
+     "quiz": 3,
+     "rate": 0.088
+    }
+   ],
+   "template": [
+    {
+     "value": "quiz-t",
+     "n": 54,
+     "down": 8,
+     "up": 2,
+     "quiz": 27,
+     "rate": 0.148
+    },
+    {
+     "value": "fast-t",
+     "n": 35,
+     "down": 5,
+     "up": 2,
+     "quiz": 0,
+     "rate": 0.143
+    },
+    {
+     "value": "meme-t",
+     "n": 47,
+     "down": 4,
+     "up": 3,
+     "quiz": 0,
+     "rate": 0.085
+    },
+    {
+     "value": "slow-t",
+     "n": 47,
+     "down": 4,
+     "up": 6,
+     "quiz": 0,
+     "rate": 0.085
+    },
+    {
+     "value": "explainer-t",
+     "n": 57,
+     "down": 3,
+     "up": 9,
+     "quiz": 0,
+     "rate": 0.053
+    }
+   ],
+   "format": [
+    {
+     "value": "quiz",
+     "n": 54,
+     "down": 8,
+     "up": 2,
+     "quiz": 27,
+     "rate": 0.148
+    },
+    {
+     "value": "fast",
+     "n": 35,
+     "down": 5,
+     "up": 2,
+     "quiz": 0,
+     "rate": 0.143
+    },
+    {
+     "value": "meme",
+     "n": 47,
+     "down": 4,
+     "up": 3,
+     "quiz": 0,
+     "rate": 0.085
+    },
+    {
+     "value": "slow",
+     "n": 47,
+     "down": 4,
+     "up": 6,
+     "quiz": 0,
+     "rate": 0.085
+    },
+    {
+     "value": "explainer",
+     "n": 57,
+     "down": 3,
+     "up": 9,
+     "quiz": 0,
+     "rate": 0.053
+    }
+   ],
+   "generator": [
+    {
+     "value": "animkit",
+     "n": 67,
+     "down": 6,
+     "up": 3,
+     "quiz": 11,
+     "rate": 0.09
+    }
+   ],
+   "media": [
+    {
+     "value": "card",
+     "n": 54,
+     "down": 8,
+     "up": 2,
+     "quiz": 27,
+     "rate": 0.148
+    },
+    {
+     "value": "gif",
+     "n": 99,
+     "down": 9,
+     "up": 16,
+     "quiz": 0,
+     "rate": 0.091
+    },
+    {
+     "value": "png",
+     "n": 36,
+     "down": 3,
+     "up": 2,
+     "quiz": 0,
+     "rate": 0.083
+    },
+    {
+     "value": "video",
+     "n": 51,
+     "down": 4,
+     "up": 2,
+     "quiz": 0,
+     "rate": 0.078
+    }
+   ],
+   "sound": [
+    {
+     "value": "sound",
+     "n": 44,
+     "down": 8,
+     "up": 1,
+     "quiz": 3,
+     "rate": 0.182
+    },
+    {
+     "value": "silent",
+     "n": 196,
+     "down": 16,
+     "up": 21,
+     "quiz": 24,
+     "rate": 0.082
+    }
+   ]
+  },
+  "colour_rates": [
+   {
+    "value": "dark",
+    "n": 61,
+    "down": 15,
+    "rate": 0.246
+   },
+   {
+    "value": "light",
+    "n": 125,
+    "down": 1,
+    "rate": 0.008
+   },
+   {
+    "value": "hue lime",
+    "n": 11,
+    "down": 1,
+    "rate": 0.091
+   },
+   {
+    "value": "hue teal",
+    "n": 16,
+    "down": 1,
+    "rate": 0.062
+   },
+   {
+    "value": "hue yellow",
+    "n": 19,
+    "down": 3,
+    "rate": 0.158
+   },
+   {
+    "value": "hue green",
+    "n": 13,
+    "down": 0,
+    "rate": 0.0
+   },
+   {
+    "value": "hue magenta",
+    "n": 13,
+    "down": 2,
+    "rate": 0.154
+   },
+   {
+    "value": "hue orange",
+    "n": 14,
+    "down": 1,
+    "rate": 0.071
+   },
+   {
+    "value": "hue neutral",
+    "n": 22,
+    "down": 3,
+    "rate": 0.136
+   },
+   {
+    "value": "hue cyan",
+    "n": 16,
+    "down": 1,
+    "rate": 0.062
+   },
+   {
+    "value": "hue azure",
+    "n": 16,
+    "down": 1,
+    "rate": 0.062
+   },
+   {
+    "value": "hue blue",
+    "n": 14,
+    "down": 1,
+    "rate": 0.071
+   },
+   {
+    "value": "hue pink",
+    "n": 17,
+    "down": 2,
+    "rate": 0.118
+   },
+   {
+    "value": "hue red",
+    "n": 8,
+    "down": 0,
+    "rate": 0.0
+   }
+  ],
+  "conclusions": [
+   "topic predicts downvotes best (AUC 0.90, 90% interval 0.79 to 0.95; 98.75% lower bound 0.74, adjusted for picking the best of 4 groups).",
+   "It is clearly ahead of production.",
+   "It is not clearly ahead of colour, embedding: the data cannot tell them apart.",
+   "Downvoted items are closer to each other in look space than random items (mean cosine 0.73 against -0.01, p=0.000).",
+   "Downvoted items are not clearly closer to each other in caption space (p=0.89).",
+   "Based on 24 downvotes among 240 items from one person: read this as a hint, not a rule."
+  ]
+ },
+ "min_n": 8,
+ "groups": {
+  "purpose": [
+   {
+    "value": "learn",
+    "n": 81,
+    "median_dwell_s": 8.3,
+    "mean_residual": 0.058,
+    "se": 0.052,
+    "like_rate": 0.062,
+    "likes": 5,
+    "back_rate": 0.0,
+    "comments": 0,
+    "voted_n": 87,
+    "up": 5,
+    "down": 6,
+    "quiz_half": 14
+   },
+   {
+    "value": "news",
+    "n": 68,
+    "median_dwell_s": 7.6,
+    "mean_residual": -0.009,
+    "se": 0.086,
+    "like_rate": 0.162,
+    "likes": 11,
+    "back_rate": 0.0,
+    "comments": 3,
+    "voted_n": 78,
+    "up": 11,
+    "down": 10,
+    "quiz_half": 6
+   },
+   {
+    "value": "fun",
+    "n": 67,
+    "median_dwell_s": 7.7,
+    "mean_residual": -0.061,
+    "se": 0.091,
+    "like_rate": 0.09,
+    "likes": 6,
+    "back_rate": 0.0,
+    "comments": 2,
+    "voted_n": 75,
+    "up": 6,
+    "down": 8,
+    "quiz_half": 7
+   }
+  ],
+  "source": [
+   {
+    "value": "tenor",
+    "n": 54,
+    "median_dwell_s": 7.7,
+    "mean_residual": 0.065,
+    "se": 0.064,
+    "like_rate": 0.074,
+    "likes": 4,
+    "back_rate": 0.0,
+    "comments": 2,
+    "voted_n": 60,
+    "up": 4,
+    "down": 6,
+    "quiz_half": 7
+   },
+   {
+    "value": "own",
+    "n": 52,
+    "median_dwell_s": 8.2,
+    "mean_residual": 0.051,
+    "se": 0.06,
+    "like_rate": 0.154,
+    "likes": 8,
+    "back_rate": 0.0,
+    "comments": 0,
+    "voted_n": 57,
+    "up": 8,
+    "down": 5,
+    "quiz_half": 3
+   },
+   {
+    "value": "generated",
+    "n": 61,
+    "median_dwell_s": 8.1,
+    "mean_residual": 0.046,
+    "se": 0.056,
+    "like_rate": 0.049,
+    "likes": 3,
+    "back_rate": 0.0,
+    "comments": 1,
+    "voted_n": 67,
+    "up": 3,
+    "down": 6,
+    "quiz_half": 11
+   },
+   {
+    "value": "news",
+    "n": 49,
+    "median_dwell_s": 7.3,
+    "mean_residual": -0.183,
+    "se": 0.151,
+    "like_rate": 0.143,
+    "likes": 7,
+    "back_rate": 0.0,
+    "comments": 2,
+    "voted_n": 56,
+    "up": 7,
+    "down": 7,
+    "quiz_half": 6
+   }
+  ],
+  "media": [
+   {
+    "value": "card",
+    "n": 46,
+    "median_dwell_s": 8.7,
+    "mean_residual": 0.089,
+    "se": 0.064,
+    "like_rate": 0.043,
+    "likes": 2,
+    "back_rate": 0.0,
+    "comments": 0,
+    "voted_n": 54,
+    "up": 2,
+    "down": 8,
+    "quiz_half": 27
+   },
+   {
+    "value": "png",
+    "n": 33,
+    "median_dwell_s": 7.8,
+    "mean_residual": 0.084,
+    "se": 0.079,
+    "like_rate": 0.061,
+    "likes": 2,
+    "back_rate": 0.0,
+    "comments": 0,
+    "voted_n": 36,
+    "up": 2,
+    "down": 3,
+    "quiz_half": 0
+   },
+   {
+    "value": "gif",
+    "n": 90,
+    "median_dwell_s": 7.6,
+    "mean_residual": 0.035,
+    "se": 0.049,
+    "like_rate": 0.178,
+    "likes": 16,
+    "back_rate": 0.0,
+    "comments": 2,
+    "voted_n": 99,
+    "up": 16,
+    "down": 9,
+    "quiz_half": 0
+   },
+   {
+    "value": "video",
+    "n": 47,
+    "median_dwell_s": 7.3,
+    "mean_residual": -0.212,
+    "se": 0.154,
+    "like_rate": 0.043,
+    "likes": 2,
+    "back_rate": 0.0,
+    "comments": 3,
+    "voted_n": 51,
+    "up": 2,
+    "down": 4,
+    "quiz_half": 0
+   }
+  ],
+  "sound": [
+   {
+    "value": "sound",
+    "n": 36,
+    "median_dwell_s": 8.3,
+    "mean_residual": 0.126,
+    "se": 0.062,
+    "like_rate": 0.028,
+    "likes": 1,
+    "back_rate": 0.0,
+    "comments": 1,
+    "voted_n": 44,
+    "up": 1,
+    "down": 8,
+    "quiz_half": 3
+   },
+   {
+    "value": "silent",
+    "n": 180,
+    "median_dwell_s": 7.8,
+    "mean_residual": -0.025,
+    "se": 0.051,
+    "like_rate": 0.117,
+    "likes": 21,
+    "back_rate": 0.0,
+    "comments": 4,
+    "voted_n": 196,
+    "up": 21,
+    "down": 16,
+    "quiz_half": 24
+   }
+  ],
+  "topic": [
+   {
+    "value": "memes",
+    "n": 12,
+    "median_dwell_s": 10.6,
+    "mean_residual": 0.285,
+    "se": 0.137,
+    "like_rate": 0.083,
+    "likes": 1,
+    "back_rate": 0.0,
+    "comments": 0,
+    "voted_n": 32,
+    "up": 1,
+    "down": 20,
+    "quiz_half": 1
+   },
+   {
+    "value": "cats",
+    "n": 34,
+    "median_dwell_s": 8.1,
+    "mean_residual": 0.071,
+    "se": 0.073,
+    "like_rate": 0.088,
+    "likes": 3,
+    "back_rate": 0.0,
+    "comments": 0,
+    "voted_n": 35,
+    "up": 3,
+    "down": 1,
+    "quiz_half": 4
+   },
+   {
+    "value": "cooking",
+    "n": 37,
+    "median_dwell_s": 8.3,
+    "mean_residual": 0.052,
+    "se": 0.081,
+    "like_rate": 0.108,
+    "likes": 4,
+    "back_rate": 0.0,
+    "comments": 0,
+    "voted_n": 37,
+    "up": 4,
+    "down": 0,
+    "quiz_half": 4
+   },
+   {
+    "value": "physics",
+    "n": 30,
+    "median_dwell_s": 7.4,
+    "mean_residual": 0.001,
+    "se": 0.084,
+    "like_rate": 0.167,
+    "likes": 5,
+    "back_rate": 0.0,
+    "comments": 1,
+    "voted_n": 30,
+    "up": 5,
+    "down": 0,
+    "quiz_half": 3
+   },
+   {
+    "value": "chemistry",
+    "n": 23,
+    "median_dwell_s": 7.1,
+    "mean_residual": -0.025,
+    "se": 0.103,
+    "like_rate": 0.13,
+    "likes": 3,
+    "back_rate": 0.0,
+    "comments": 1,
+    "voted_n": 23,
+    "up": 3,
+    "down": 0,
+    "quiz_half": 2
+   },
+   {
+    "value": "music",
+    "n": 26,
+    "median_dwell_s": 7.8,
+    "mean_residual": -0.043,
+    "se": 0.078,
+    "like_rate": 0.077,
+    "likes": 2,
+    "back_rate": 0.0,
+    "comments": 0,
+    "voted_n": 27,
+    "up": 2,
+    "down": 1,
+    "quiz_half": 7
+   },
+   {
+    "value": "space",
+    "n": 25,
+    "median_dwell_s": 8.4,
+    "mean_residual": -0.063,
+    "se": 0.214,
+    "like_rate": 0.04,
+    "likes": 1,
+    "back_rate": 0.0,
+    "comments": 2,
+    "voted_n": 26,
+    "up": 1,
+    "down": 1,
+    "quiz_half": 4
+   },
+   {
+    "value": "history",
+    "n": 29,
+    "median_dwell_s": 7.5,
+    "mean_residual": -0.157,
+    "se": 0.18,
+    "like_rate": 0.103,
+    "likes": 3,
+    "back_rate": 0.0,
+    "comments": 1,
+    "voted_n": 30,
+    "up": 3,
+    "down": 1,
+    "quiz_half": 2
+   }
+  ],
+  "format": [
+   {
+    "value": "slow",
+    "n": 43,
+    "median_dwell_s": 7.7,
+    "mean_residual": 0.094,
+    "se": 0.065,
+    "like_rate": 0.14,
+    "likes": 6,
+    "back_rate": 0.0,
+    "comments": 1,
+    "voted_n": 47,
+    "up": 6,
+    "down": 4,
+    "quiz_half": 0
+   },
+   {
+    "value": "quiz",
+    "n": 46,
+    "median_dwell_s": 8.7,
+    "mean_residual": 0.089,
+    "se": 0.064,
+    "like_rate": 0.043,
+    "likes": 2,
+    "back_rate": 0.0,
+    "comments": 0,
+    "voted_n": 54,
+    "up": 2,
+    "down": 8,
+    "quiz_half": 27
+   },
+   {
+    "value": "fast",
+    "n": 30,
+    "median_dwell_s": 7.6,
+    "mean_residual": 0.059,
+    "se": 0.083,
+    "like_rate": 0.067,
+    "likes": 2,
+    "back_rate": 0.0,
+    "comments": 0,
+    "voted_n": 35,
+    "up": 2,
+    "down": 5,
+    "quiz_half": 0
+   },
+   {
+    "value": "meme",
+    "n": 43,
+    "median_dwell_s": 7.3,
+    "mean_residual": -0.005,
+    "se": 0.061,
+    "like_rate": 0.07,
+    "likes": 3,
+    "back_rate": 0.0,
+    "comments": 1,
+    "voted_n": 47,
+    "up": 3,
+    "down": 4,
+    "quiz_half": 0
+   },
+   {
+    "value": "explainer",
+    "n": 54,
+    "median_dwell_s": 7.5,
+    "mean_residual": -0.18,
+    "se": 0.142,
+    "like_rate": 0.167,
+    "likes": 9,
+    "back_rate": 0.0,
+    "comments": 3,
+    "voted_n": 57,
+    "up": 9,
+    "down": 3,
+    "quiz_half": 0
+   }
+  ],
+  "blog": [
+   {
+    "value": "materials-desk",
+    "n": 17,
+    "median_dwell_s": 8.2,
+    "mean_residual": 0.051,
+    "se": 0.119,
+    "like_rate": 0.118,
+    "likes": 2,
+    "back_rate": 0.0,
+    "comments": 0,
+    "voted_n": 20,
+    "up": 2,
+    "down": 3,
+    "quiz_half": 3
+   },
+   {
+    "value": "model-desk",
+    "n": 19,
+    "median_dwell_s": 5.5,
+    "mean_residual": -0.214,
+    "se": 0.274,
+    "like_rate": 0.211,
+    "likes": 4,
+    "back_rate": 0.0,
+    "comments": 1,
+    "voted_n": 19,
+    "up": 4,
+    "down": 0,
+    "quiz_half": 1
+   }
+  ],
+  "brightness": [
+   {
+    "value": "dark",
+    "n": 46,
+    "median_dwell_s": 8.1,
+    "mean_residual": 0.037,
+    "se": 0.125,
+    "like_rate": 0.087,
+    "likes": 4,
+    "back_rate": 0.0,
+    "comments": 3,
+    "voted_n": 61,
+    "up": 4,
+    "down": 15,
+    "quiz_half": 0
+   },
+   {
+    "value": "mid",
+    "n": 72,
+    "median_dwell_s": 7.7,
+    "mean_residual": 0.025,
+    "se": 0.05,
+    "like_rate": 0.167,
+    "likes": 12,
+    "back_rate": 0.0,
+    "comments": 1,
+    "voted_n": 73,
+    "up": 12,
+    "down": 1,
+    "quiz_half": 0
+   },
+   {
+    "value": "light",
+    "n": 52,
+    "median_dwell_s": 6.8,
+    "mean_residual": -0.146,
+    "se": 0.112,
+    "like_rate": 0.077,
+    "likes": 4,
+    "back_rate": 0.0,
+    "comments": 1,
+    "voted_n": 52,
+    "up": 4,
+    "down": 0,
+    "quiz_half": 0
+   }
+  ],
+  "colourfulness": [
+   {
+    "value": "high",
+    "n": 60,
+    "median_dwell_s": 7.8,
+    "mean_residual": 0.051,
+    "se": 0.058,
+    "like_rate": 0.117,
+    "likes": 7,
+    "back_rate": 0.0,
+    "comments": 1,
+    "voted_n": 62,
+    "up": 7,
+    "down": 2,
+    "quiz_half": 0
+   },
+   {
+    "value": "mid",
+    "n": 56,
+    "median_dwell_s": 7.7,
+    "mean_residual": -0.019,
+    "se": 0.108,
+    "like_rate": 0.107,
+    "likes": 6,
+    "back_rate": 0.0,
+    "comments": 1,
+    "voted_n": 62,
+    "up": 6,
+    "down": 6,
+    "quiz_half": 0
+   },
+   {
+    "value": "low",
+    "n": 54,
+    "median_dwell_s": 7.3,
+    "mean_residual": -0.112,
+    "se": 0.105,
+    "like_rate": 0.13,
+    "likes": 7,
+    "back_rate": 0.0,
+    "comments": 3,
+    "voted_n": 62,
+    "up": 7,
+    "down": 8,
+    "quiz_half": 0
+   }
+  ],
+  "hue": [
+   {
+    "value": "cyan",
+    "n": 30,
+    "median_dwell_s": 9.5,
+    "mean_residual": 0.191,
+    "se": 0.069,
+    "like_rate": 0.133,
+    "likes": 4,
+    "back_rate": 0.0,
+    "comments": 0,
+    "voted_n": 32,
+    "up": 4,
+    "down": 2,
+    "quiz_half": 0
+   },
+   {
+    "value": "blue",
+    "n": 28,
+    "median_dwell_s": 8.7,
+    "mean_residual": 0.117,
+    "se": 0.094,
+    "like_rate": 0.107,
+    "likes": 3,
+    "back_rate": 0.0,
+    "comments": 0,
+    "voted_n": 30,
+    "up": 3,
+    "down": 2,
+    "quiz_half": 0
+   },
+   {
+    "value": "yellow",
+    "n": 16,
+    "median_dwell_s": 7.8,
+    "mean_residual": 0.088,
+    "se": 0.107,
+    "like_rate": 0.125,
+    "likes": 2,
+    "back_rate": 0.0,
+    "comments": 0,
+    "voted_n": 19,
+    "up": 2,
+    "down": 3,
+    "quiz_half": 0
+   },
+   {
+    "value": "orange",
+    "n": 13,
+    "median_dwell_s": 7.2,
+    "mean_residual": 0.002,
+    "se": 0.135,
+    "like_rate": 0.077,
+    "likes": 1,
+    "back_rate": 0.0,
+    "comments": 0,
+    "voted_n": 14,
+    "up": 1,
+    "down": 1,
+    "quiz_half": 0
+   },
+   {
+    "value": "grey",
+    "n": 19,
+    "median_dwell_s": 6.7,
+    "mean_residual": -0.03,
+    "se": 0.112,
+    "like_rate": 0.053,
+    "likes": 1,
+    "back_rate": 0.0,
+    "comments": 1,
+    "voted_n": 22,
+    "up": 1,
+    "down": 3,
+    "quiz_half": 0
+   },
+   {
+    "value": "red",
+    "n": 8,
+    "median_dwell_s": 6.8,
+    "mean_residual": -0.123,
+    "se": 0.104,
+    "like_rate": 0.25,
+    "likes": 2,
+    "back_rate": 0.0,
+    "comments": 0,
+    "voted_n": 8,
+    "up": 2,
+    "down": 0,
+    "quiz_half": 0
+   },
+   {
+    "value": "pink",
+    "n": 26,
+    "median_dwell_s": 6.6,
+    "mean_residual": -0.225,
+    "se": 0.205,
+    "like_rate": 0.154,
+    "likes": 4,
+    "back_rate": 0.0,
+    "comments": 1,
+    "voted_n": 30,
+    "up": 4,
+    "down": 4,
+    "quiz_half": 0
+   },
+   {
+    "value": "green",
+    "n": 23,
+    "median_dwell_s": 6.1,
+    "mean_residual": -0.335,
+    "se": 0.22,
+    "like_rate": 0.087,
+    "likes": 2,
+    "back_rate": 0.0,
+    "comments": 3,
+    "voted_n": 24,
+    "up": 2,
+    "down": 1,
+    "quiz_half": 0
+   }
+  ]
+ },
+ "too_few": {
+  "purpose": [],
+  "source": [],
+  "media": [],
+  "sound": [],
+  "topic": [],
+  "format": [],
+  "blog": [],
+  "brightness": [],
+  "colourfulness": [],
+  "hue": [
+   {
+    "value": "purple",
+    "n": 7,
+    "comments": 0
+   }
+  ]
+ },
+ "top": [
+  {
+   "id": "history-explainer-g059",
+   "template": "explainer",
+   "caption": "History item 59",
+   "residual": 0.89,
+   "dwell_s": 14.0
+  },
+  {
+   "id": "chemistry-fast-g052",
+   "template": "fast",
+   "caption": "Chemistry item 52",
+   "residual": 0.88,
+   "dwell_s": 13.9
+  },
+  {
+   "id": "cats-slow-g050",
+   "template": "slow",
+   "caption": "Cats item 50",
+   "residual": 0.86,
+   "dwell_s": 13.6
+  },
+  {
+   "id": "physics-slow-g058",
+   "template": "slow",
+   "caption": "Physics item 58",
+   "residual": 0.85,
+   "dwell_s": 13.4
+  },
+  {
+   "id": "cats-fast-g054",
+   "template": "fast",
+   "caption": "Cats item 54",
+   "residual": 0.83,
+   "dwell_s": 13.1
+  },
+  {
+   "id": "memes-explainer-g018",
+   "template": "explainer",
+   "caption": "Memes item 18",
+   "residual": 0.8,
+   "dwell_s": 13.6
+  },
+  {
+   "id": "music-explainer-g028",
+   "template": "explainer",
+   "caption": "Music item 28",
+   "residual": 0.74,
+   "dwell_s": 12.5
+  },
+  {
+   "id": "cooking-fast-g026",
+   "template": "fast",
+   "caption": "Cooking item 26",
+   "residual": 0.71,
+   "dwell_s": 12.1
+  },
+  {
+   "id": "memes-slow-g030",
+   "template": "slow",
+   "caption": "Memes item 30",
+   "residual": 0.69,
+   "dwell_s": 11.8
+  },
+  {
+   "id": "cooking-slow-g037",
+   "template": "slow",
+   "caption": "Cooking item 37",
+   "residual": 0.68,
+   "dwell_s": 11.6
+  }
+ ],
+ "bottom": [
+  {
+   "id": "space-explainer-g040",
+   "template": "explainer",
+   "caption": "Space item 40",
+   "residual": -4.76,
+   "dwell_s": 0.1
+  },
+  {
+   "id": "history-explainer-g077",
+   "template": "explainer",
+   "caption": "History item 77",
+   "residual": -4.72,
+   "dwell_s": 0.1
+  },
+  {
+   "id": "cats-fast-g183",
+   "template": "fast",
+   "caption": "Cats item 183",
+   "residual": -1.05,
+   "dwell_s": 2.8
+  },
+  {
+   "id": "chemistry-quiz-g186",
+   "template": "quiz",
+   "caption": "Chemistry item 186",
+   "residual": -1.05,
+   "dwell_s": 2.8
+  },
+  {
+   "id": "cooking-meme-g202",
+   "template": "meme",
+   "caption": "Cooking item 202",
+   "residual": -0.99,
+   "dwell_s": 2.9
+  },
+  {
+   "id": "physics-quiz-g222",
+   "template": "quiz",
+   "caption": "Physics item 222",
+   "residual": -0.97,
+   "dwell_s": 2.8
+  },
+  {
+   "id": "space-explainer-g132",
+   "template": "explainer",
+   "caption": "Space item 132",
+   "residual": -0.93,
+   "dwell_s": 2.9
+  },
+  {
+   "id": "history-explainer-g099",
+   "template": "explainer",
+   "caption": "History item 99",
+   "residual": -0.84,
+   "dwell_s": 3.4
+  },
+  {
+   "id": "cooking-slow-g106",
+   "template": "slow",
+   "caption": "Cooking item 106",
+   "residual": -0.83,
+   "dwell_s": 3.3
+  },
+  {
+   "id": "space-slow-g098",
+   "template": "slow",
+   "caption": "Space item 98",
+   "residual": -0.79,
+   "dwell_s": 3.5
+  }
+ ],
+ "comments": [
+  {
+   "time": "2026-11-06 22:20",
+   "item": "physics-meme-g100",
+   "caption": "Physics item 100",
+   "text": "zu laut"
+  },
+  {
+   "time": "2026-11-06 22:20",
+   "item": "history-explainer-g077",
+   "caption": "History item 77",
+   "text": "mehr davon, das war gut"
+  },
+  {
+   "time": "2026-11-06 22:20",
+   "item": "space-explainer-g040",
+   "caption": "Space item 40",
+   "text": "mehr davon, das war gut"
+  },
+  {
+   "time": "2026-11-06 22:20",
+   "item": "space-slow-g010",
+   "caption": "Space item 10",
+   "text": "mehr davon, das war gut"
+  },
+  {
+   "time": "2026-11-06 22:20",
+   "item": "chemistry-explainer-g003",
+   "caption": "Chemistry item 3",
+   "text": "mehr davon, das war gut"
+  }
+ ],
+ "observations": {
+  "more": [
+   "topic memes: dwell about x1.33 of the session norm (n=12, median 10.6 s, 1 liked)",
+   "sound sound: dwell about x1.13 of the session norm (n=36, median 8.3 s, 1 liked)",
+   "format slow: dwell about x1.10 of the session norm (n=43, median 7.7 s, 6 liked)",
+   "media type card: dwell about x1.09 of the session norm (n=46, median 8.7 s, 2 liked)"
+  ],
+  "less": [
+   "media type video: dwell about x0.81 of the session norm (n=47, median 7.3 s, 2 liked)",
+   "format explainer: dwell about x0.84 of the session norm (n=54, median 7.5 s, 9 liked)",
+   "source news: dwell about x0.83 of the session norm (n=49, median 7.3 s, 7 liked)"
+  ],
+  "liked": [
+   "news blog model-desk: liked 4 of 19 items (21%, all items 10%)",
+   "media type gif: liked 16 of 90 items (18%, all items 10%)",
+   "topic physics: liked 5 of 30 items (17%, all items 10%)"
+  ]
+ }
+}
