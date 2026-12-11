@@ -73,6 +73,12 @@ fun pairSounds(imageKeys: Collection<String>, soundKeys: Collection<String>): Ma
 
 object MediaRepo {
     private val EXTENSIONS = setOf("gif", "png", "jpg", "jpeg", "webp", "bmp", "heic", "avif")
+    /** Folder names (lower case) that this build does not read. */
+    private val SKIPPED_FOLDERS = setOf("secure")
+
+    /** True for a folder the scan does not enter: hidden folders and [SKIPPED_FOLDERS]. */
+    internal fun skipFolder(name: String) = name.startsWith(".") || name.lowercase() in SKIPPED_FOLDERS
+
     const val STATS_CSV = "gifscroll-stats.csv"
     const val EVENTS_TSV = "gifscroll-events.tsv"
     const val MANIFEST = "manifest.jsonl"
@@ -98,6 +104,7 @@ object MediaRepo {
                     val name = c.getString(1) ?: continue
                     val mime = c.getString(2) ?: ""
                     if (name.startsWith(".")) continue
+                    if (mime == Document.MIME_TYPE_DIR && skipFolder(name)) continue
                     val ext = name.substringAfterLast('.', "").lowercase()
                     if (mime == Document.MIME_TYPE_DIR) {
                         stack.add(id to "$prefix$name/")
